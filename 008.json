@@ -128,16 +128,18 @@
       "ana_ekran_arkaplan_url": "https://kralmedya.github.io/FOTOLAR/radyo2000arkaplan.jpg",
     "anaekran_mutluluk_YEDEK": "https://kralmedya.github.io/FOTOLAR/anaekran_mutluluk.webp"
   },
-  "ADMOB_REKLAMLAR": {
-    "GECIS_REKLAM_SAYACI": 1,
-    "BANNER": "",
-    "GECIS": "ca-app-pub-3210781577321184/6437348274",
-    "OPEN": "ca-app-pub-3210781577321184/3717797509",
-    "is_admob_enabled": true,
-    "is_banner_enabled": true,
-    "is_interstitial_enabled": true,
-    "is_app_open_enabled": true 
-  },
+"ADMOB_REKLAMLAR": {
+  "GECIS_REKLAM_SAYACI": 1,
+  "BANNER": "",
+  "GECIS": "ca-app-pub-3210781577321184/6437348274",
+  "OPEN": "ca-app-pub-3210781577321184/3717797509",
+  "NATIVE": "ca-app-pub-3210781577321184/1977340421",
+  "is_admob_enabled": true,
+  "is_banner_enabled": true,
+  "is_interstitial_enabled": true,
+  "is_app_open_enabled": true,
+  "is_native_enabled": true
+},
 "VERSIYON_KONTROLU": {
   "min_zorunlu_versiyon_kodu": 1,
   "son_versiyon_kodu": 1,
