@@ -138,7 +138,8 @@
   "is_banner_enabled": true,
   "is_interstitial_enabled": true,
   "is_app_open_enabled": true,
-  "is_native_enabled": true
+  "is_native_enabled": true,
+  "is_test_ads_enabled": false
 },
 "VERSIYON_KONTROLU": {
   "min_zorunlu_versiyon_kodu": 1,
