@@ -135,10 +135,10 @@
   "OPEN": "ca-app-pub-3210781577321184/3717797509",
   "NATIVE": "ca-app-pub-3210781577321184/1977340421",
   "is_admob_enabled": true,
-  "is_banner_enabled": false,
+  "is_banner_enabled": true,
   "is_interstitial_enabled": true,
   "is_app_open_enabled": true,
-  "is_native_enabled": false,
+  "is_native_enabled": true,
   "is_test_ads_enabled": false
 },
 "VERSIYON_KONTROLU": {
